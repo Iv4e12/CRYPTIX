@@ -1,7 +1,7 @@
 
 # CRYPTIX
 
-A desktop cryptography workstation built with Python and PySide6 for Hack Club Hack Cast.
+A desktop cryptography workstation built with Python and PySide6.
 
 ## Features
 
@@ -47,7 +47,7 @@ Run CRYPTIX:
 python main.py
 ```
 
-Made for Hack Club Hack Cast.
+Made for Hack Club.
 
 Thank you for checking out CRYPTIX!
 (If you made it this far, try pressing CTRL + H in CRYPTIX ;] )
